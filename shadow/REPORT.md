@@ -1,12 +1,12 @@
 # Shadow test report
 
-Brand-new items since 2026-10-26, last run 2026-12-07 (0 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
+Brand-new items since 2026-10-26, last run 2026-12-08 (1 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
 
 | | Scams caught | Real jobs flagged |
 |---|---|---|
-| Rules alone | 1/7 | 1/34 |
-| Rules + shipped model | 5/7 | 2/34 |
-| Rules + candidate model | 7/7 | 2/34 |
+| Rules alone | 1/7 | 1/35 |
+| Rules + shipped model | 5/7 | 2/35 |
+| Rules + candidate model | 7/7 | 2/35 |
 
 ## Where the two models disagree
 
