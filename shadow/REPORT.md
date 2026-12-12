@@ -1,22 +1,24 @@
 # Shadow test report
 
-Brand-new items since 2026-10-26, last run 2026-12-11 (0 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
+Brand-new items since 2026-10-26, last run 2026-12-12 (1 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
 
 | | Scams caught | Real jobs flagged |
 |---|---|---|
-| Rules alone | 1/8 | 1/36 |
-| Rules + shipped model | 5/8 | 2/36 |
-| Rules + candidate model | 7/8 | 2/36 |
+| Rules alone | 1/8 | 1/37 |
+| Rules + shipped model | 5/8 | 2/37 |
+| Rules + candidate model | 7/8 | 3/37 |
 
 ## Where the two models disagree
 
 - 2026-10-26 · scam · flagged by candidate only (p 0.788 vs 0.847) · 09.16.2026: [EXT] Employment Offer ( Freelance Assistant Needed Urgently )  · https://security.arizona.edu/phishing_alerts
 - 2026-11-10 · scam · flagged by candidate only (p 0.816 vs 0.814) · 11.08.2026 : [EXT] Job Employment ( Part - time Position ) · https://security.arizona.edu/phishing_alerts
+- 2026-12-12 · legit · flagged by candidate only (p 0.816 vs 0.658) · Door-to-door Aptive Salesperson · https://www.byui.edu/help-wanted-postings/door-to-door-aptive-salesperson
 
 ## Real jobs flagged by either model
 
 - 2026-10-26 · rules review · shipped 0.57 · candidate 0.708 · Package Delivery Driver · https://www.byui.edu/help-wanted-postings/package-delivery-driver
 - 2026-11-10 · rules caution · shipped 0.929 · candidate 0.629 · Snowboard / Ski Instructors · https://www.byui.edu/help-wanted-postings/snowboard-ski-instructors-2
+- 2026-12-12 · rules caution · shipped 0.816 · candidate 0.658 · Door-to-door Aptive Salesperson · https://www.byui.edu/help-wanted-postings/door-to-door-aptive-salesperson
 
 ## Scams missed by both
 
