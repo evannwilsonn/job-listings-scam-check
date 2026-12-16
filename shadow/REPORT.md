@@ -1,18 +1,19 @@
 # Shadow test report
 
-Brand-new items since 2026-10-26, last run 2026-12-15 (0 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
+Brand-new items since 2026-10-26, last run 2026-12-16 (1 new today). Labels come from the source (university-moderated job board = real; university security team's published scam email = scam) and are not reviewed.
 
 | | Scams caught | Real jobs flagged |
 |---|---|---|
-| Rules alone | 1/8 | 1/37 |
-| Rules + shipped model | 5/8 | 2/37 |
-| Rules + candidate model | 7/8 | 3/37 |
+| Rules alone | 1/9 | 1/37 |
+| Rules + shipped model | 5/9 | 2/37 |
+| Rules + candidate model | 8/9 | 3/37 |
 
 ## Where the two models disagree
 
 - 2026-10-26 · scam · flagged by candidate only (p 0.788 vs 0.847) · 09.16.2026: [EXT] Employment Offer ( Freelance Assistant Needed Urgently )  · https://security.arizona.edu/phishing_alerts
 - 2026-11-10 · scam · flagged by candidate only (p 0.816 vs 0.814) · 11.08.2026 : [EXT] Job Employment ( Part - time Position ) · https://security.arizona.edu/phishing_alerts
 - 2026-12-12 · legit · flagged by candidate only (p 0.816 vs 0.658) · Door-to-door Aptive Salesperson · https://www.byui.edu/help-wanted-postings/door-to-door-aptive-salesperson
+- 2026-12-16 · scam · flagged by candidate only (p 0.677 vs 0.699) · 12.15.2026: [EXT] Job Employment ( Part - time Position ) · https://security.arizona.edu/phishing_alerts
 
 ## Real jobs flagged by either model
 
